@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -10,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #e66a3b;
-  --primary-cta-text: #2d261f;
-  --secondary-cta: #7dc8c9;
-  --secondary-cta-text: #152a2a;
-  --background-accent: #e66a3b;
+  --primary-cta: #1e3a5c;
+  --primary-cta-text: #f6f3e8;
+  --secondary-cta: #f1dc8f;
+  --secondary-cta-text: #1d2a3a;
+  --background-accent: #f1dc8f;
 
-  --background: #f5ece4;
-  --foreground: #152a2a;
-  --card: #ebe1d9;
+  --background: #f6f3e8;
+  --foreground: #1d2a3a;
+  --card: #ede7d6;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ebe1d9;
-  --muted-foreground: #3c4f4f;
+  --muted: #ede7d6;
+  --muted-foreground: #45505f;
   --accent: var(--background-accent);
-  --accent-foreground: #152a2a;
-  --deep: #e66a3b;
-  --deep-foreground: #000000;
+  --accent-foreground: #1d2a3a;
+  --deep: #1e3a5c;
+  --deep-foreground: #f6f3e8;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #ccc2b9;
-  --input: #ccc2b9;
+  --border: #d3cbb5;
+  --input: #c9c8bc;
   --ring: var(--primary-cta);
 
-  --font-heading: "Outfit", "Bodoni 72", Didot, Georgia, serif;
-  --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Karla", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
@@ -126,7 +125,7 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Karla", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     font-stretch: 112%;
     letter-spacing: 0;
@@ -134,7 +133,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Outfit", "Bodoni 72", Didot, Georgia, serif;
+    font-family: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
     font-weight: var(--heading-weight);
     font-stretch: 100%;
     letter-spacing: var(--heading-tracking);
